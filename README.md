@@ -11,6 +11,9 @@ aplicação da OminTecnologia, empresa em fundação. O repositório é privado;
 resumo da minha atuação de outubro a dezembro de 2026 (cerca de 185 commits e mais de
 40 pull requests integrados).
 
+Telas (com dados fictícios), arquitetura e decisões técnicas no
+[portfólio do Kemi](https://github.com/haendelh/kemi-portfolio).
+
 ### 📱 App multiplataforma (Flutter)
 - Telas de cadastro, ativação de conta, início, pacientes, agenda e perfil para Android, iOS e web
 - Navegação com go_router e barra de navegação persistente entre as telas internas
